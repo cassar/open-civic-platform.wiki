@@ -5,3 +5,8 @@ Attribute        | Type
 -----------------|---------
 id               | integer
 name             | string
+
+## Description
+
+This would be in the form of a questions, or perhaps even a bill before
+parliament.

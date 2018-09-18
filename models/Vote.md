@@ -4,3 +4,7 @@ Attribute        | Type
 -----------------|---------
 id               | integer
 user_id          | integer
+
+## Description
+
+Simply a yes or no precede by a chat.
