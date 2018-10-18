@@ -1,29 +1,39 @@
-## Home - Issues Index
+## Home - Groups Index
 
 ### Links
 
 - Sign in
 - Sign up
-- My Groups
+- New Group
+- Join Group
 
 ### Content
 
-- Issues Index
-  - Issue belonging to public groups.
-  - + User's Issues in their private groups.
+- Groups Index
+  - Top Issues in the User's groups.
+
+- Invitations to Join Groups
+  - Top Issues in that Group.
+
+- Other groups the user might want to request to join.
+
+## Group Show
+
+### Links
+
+- New Issue
+
+### Content
+
+- Issues in that group.
 
 ## Issue Show
 
 ### Links
 
 - New Position
-- Support Position(Position)
-
-## Groups Index
-
-### Links
-
-- New Group
-- Join Group(Group)
+- New/Edit Support(Position)
 
 ### Content
+
+Positions will be ordered with most popular positions ordered in the middle.

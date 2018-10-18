@@ -9,4 +9,4 @@ name             | string
 
 ## Description
 
-This would be in the form of proposition.
+This would be in the form of a proposition.

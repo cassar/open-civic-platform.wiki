@@ -7,5 +7,5 @@ name             | string
 
 ## Description
 
-This could be members of a body corporate who only allow other members into the
+This could be members of a book club who only allow other members into the
 group if they know who they are.
