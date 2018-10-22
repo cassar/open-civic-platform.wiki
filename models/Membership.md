@@ -13,7 +13,6 @@ status           | string
 
 - Member
 - Invitee
-- Requester
 
 ## Description
 

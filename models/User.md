@@ -3,6 +3,7 @@ Standard user model using Devise Authentication.
 Attribute        | Type
 -----------------|---------
 id               | integer
+name             | string
 [Devise Attributes]
 
 ## Description
