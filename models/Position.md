@@ -5,7 +5,7 @@ Attribute        | Type
 id               | integer
 issue_id         | integer
 name             | string
-case             | text
+outline          | text
 
 ## Description
 
