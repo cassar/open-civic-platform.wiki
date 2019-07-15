@@ -4,7 +4,7 @@
 
 A way to create, discuss, track, and resolve issues affecting groups of people.
 
-Discuss. Organise. Act.
+**Discuss. Organise. Act.**
 
 ### Discuss
 
